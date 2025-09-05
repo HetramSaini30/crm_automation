@@ -10,6 +10,7 @@ public class script1 {
 
 	public static void main(String[] args) throws InterruptedException {
 			WebDriver driver =new ChromeDriver();
+			
 			driver.manage().window().maximize();
 			driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(15));
 			driver.get("http://localhost:8888/index.php?action=index&module=Home");
